@@ -1,0 +1,44 @@
+{
+  "name": "@askable-ui/mcp",
+  "version": "0.1.0",
+  "description": "MCP server and browser bridge for askable UI context",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/askable-ui/askable-mcp.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "askable",
+    "mcp",
+    "model-context-protocol",
+    "llm",
+    "ui-context"
+  ],
+  "homepage": "https://github.com/askable-ui/askable-mcp",
+  "license": "MIT",
+  "dependencies": {
+    "@askable-ui/core": "^0.5.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
