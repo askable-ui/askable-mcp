@@ -5,6 +5,9 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "bin": {
+    "askable-mcp": "./dist/cli.js"
+  },
   "exports": {
     ".": {
       "import": "./dist/index.js",
@@ -21,6 +24,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "start": "node ./dist/cli.js",
     "test": "vitest run"
   },
   "keywords": [
@@ -38,6 +42,7 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@types/node": "^24.5.2",
     "typescript": "^6.0.2",
     "vitest": "^4.1.2"
   }
